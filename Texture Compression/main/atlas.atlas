@@ -1,0 +1,7 @@
+images {
+  image: "/main/Circle.png"
+}
+images {
+  image: "/main/Triangle.png"
+}
+inner_padding: 2

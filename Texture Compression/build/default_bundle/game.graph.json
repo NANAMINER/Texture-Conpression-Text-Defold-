@@ -1,0 +1,73 @@
+[ {
+  "path" : "/<AnonymousRoot>",
+  "hexDigest" : null,
+  "children" : [ "/main/main.collectionc", "/builtins/render/default.renderc", "/input/game.input_bindingc", "/builtins/input/default.gamepadsc", "/builtins/render/default.display_profilesc", "/builtins/scripts/debugger.luac" ]
+}, {
+  "path" : "/main/main.collectionc",
+  "hexDigest" : "1c36c4b1a6fe9827155dec31e9d590ea705bb4eb",
+  "children" : [ "/_generated_dbae71032a91fcf2.goc" ]
+}, {
+  "path" : "/_generated_dbae71032a91fcf2.goc",
+  "hexDigest" : "60b4921c555280138a4c4298952b94206b21d5a2",
+  "children" : [ "/_generated_3fa5da7c5a9e3f22.spritec", "/_generated_2d9596d192f88a49.spritec" ]
+}, {
+  "path" : "/_generated_3fa5da7c5a9e3f22.spritec",
+  "hexDigest" : "47f0830706d526e0e89442913b8d90b7e46645b0",
+  "children" : [ "/builtins/materials/sprite.materialc", "/main/atlas.a.texturesetc" ]
+}, {
+  "path" : "/builtins/materials/sprite.materialc",
+  "hexDigest" : "5fcb8d2abe470a02e6bf66ea5032b911c6109f57",
+  "children" : [ "/shader_-7170045909771754498.spc" ]
+}, {
+  "path" : "/shader_-7170045909771754498.spc",
+  "hexDigest" : "cfc3e8f8f6805c6756e9d772023d18f786dce0f9",
+  "children" : [ ]
+}, {
+  "path" : "/main/atlas.a.texturesetc",
+  "hexDigest" : "006396c96c70272b3ef4aedb61af123d6382bc0b",
+  "children" : [ "/main/atlas.texturec" ]
+}, {
+  "path" : "/main/atlas.texturec",
+  "hexDigest" : "9c0cd6f120746dba18143af6ee4bed5c5d2d1335",
+  "children" : [ ]
+}, {
+  "path" : "/_generated_2d9596d192f88a49.spritec",
+  "hexDigest" : "15ec9c3d71ab2b3c79d4ecb31e5800abbe92c753",
+  "children" : [ "/builtins/materials/sprite.materialc", "/main/atlas.a.texturesetc" ]
+}, {
+  "path" : "/builtins/render/default.renderc",
+  "hexDigest" : "62fcf66fed9988305fe48996f4d7693b2fac6e49",
+  "children" : [ "/builtins/render/default.render_scriptc" ]
+}, {
+  "path" : "/builtins/render/default.render_scriptc",
+  "hexDigest" : "8ac1cb6ac816eb5c87e39e4f1db606a840bfeef8",
+  "children" : [ ]
+}, {
+  "path" : "/input/game.input_bindingc",
+  "hexDigest" : "9b525bf47b7a7a9c35ad9b07723421404c35dc0f",
+  "children" : [ ]
+}, {
+  "path" : "/builtins/input/default.gamepadsc",
+  "hexDigest" : "232176928f9206a6b03626ef40cbf206f1607150",
+  "children" : [ ]
+}, {
+  "path" : "/builtins/render/default.display_profilesc",
+  "hexDigest" : "4187e11a10b0dd0d7f1b34d3ae3c0e9632dc69fd",
+  "children" : [ ]
+}, {
+  "path" : "/builtins/scripts/debugger.luac",
+  "hexDigest" : "77adbdd26577281f06442227379c583b65a3d5e9",
+  "children" : [ "/builtins/scripts/edn.luac", "/builtins/scripts/mobdebug.luac" ]
+}, {
+  "path" : "/builtins/scripts/edn.luac",
+  "hexDigest" : "aa6af1a98c054bcba118cbc89c865f153329cb90",
+  "children" : [ ]
+}, {
+  "path" : "/builtins/scripts/mobdebug.luac",
+  "hexDigest" : "492d8a853a57014e77f2b5962d8a88a6c9d2a37e",
+  "children" : [ "/builtins/scripts/socket.luac", "/builtins/scripts/edn.luac" ]
+}, {
+  "path" : "/builtins/scripts/socket.luac",
+  "hexDigest" : "8320005ba8a06c7be742354fdb4ae14194b49928",
+  "children" : [ ]
+} ]
